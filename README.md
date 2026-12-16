@@ -1,3 +1,14 @@
+<p align="center">
+  <img src=".github/banner.svg" width="100%" alt="Pixels Wallpaper Generator: seeded deterministic 8K pixel art wallpapers">
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/PIX--02-Visuals_%26_Themes-FF6B9A?style=flat-square&labelColor=0D1117" alt="PIX-02"></a>
+  <img src="https://img.shields.io/badge/platform-Cross--Platform_CLI-2A313C?style=flat-square&labelColor=0D1117" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-Python_%C2%B7_NumPy_%C2%B7_Pillow-2A313C?style=flat-square&labelColor=0D1117" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/pixels-wallpaper-generator?style=flat-square&labelColor=0D1117&color=2A313C" alt="License">
+</p>
+
 # pixels wallpaper
 
 Pseudo-random pixel art wallpaper generator. It outputs 8K (4320 px height) images in several aspect ratios, with full control over dot color, density and shading.
@@ -168,3 +179,7 @@ python3 wallpaper_generator.py --seed 6 --rainbow --hue-start 204.5 --hue-span 0
 
 - **Code:** [PolyForm Noncommercial 1.0.0](LICENSE). Free to use, copy, modify and share, but not for commercial purposes.
 - **Generated images and artwork:** [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Credit the author, don't use commercially, and share derivatives under the same license.
+
+---
+
+Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
