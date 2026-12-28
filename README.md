@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-pixels-wallpaper-generator">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
-      <img src=".github/banner-dark.png" width="100%" alt="Pixels Wallpaper Generator: seeded deterministic 8K pixel art wallpapers">
-    </picture>
+    <img src=".github/banner.png" width="100%" alt="Pixels Wallpaper Generator: 8K pixel art wallpapers from a seed">
   </a>
 </p>
 
